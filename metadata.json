@@ -1,0 +1,10 @@
+
+{
+  "name": "KQ-AI - Trợ lý Giáo viên Pro 2026",
+  "description": "Siêu trợ lý ảo giáo dục tối ưu cho giáo viên Việt Nam. Hỗ trợ soạn bài, tạo đề thi và mô phỏng 3D.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
